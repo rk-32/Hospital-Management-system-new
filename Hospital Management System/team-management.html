@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>Doctor & Team Management</header>
+
+<div class="container">
+
+<div class="card">
+<h3>Create Team</h3>
+
+<form action="TeamServlet" method="post">
+
+<label>Specialty</label>
+<input type="text" name="specialty" required>
+
+<label>Select Consultant</label>
+<select name="consultantId">
+    <option value="1">Dr. Semi</option>
+</select>
+
+<label>Select Junior Doctors</label>
+<select name="juniorDoctors" multiple>
+    <option value="2">Junior Dr 1</option>
+    <option value="3">Junior Dr 2</option>
+</select>
+
+<label>Select Other Doctors</label>
+<select name="otherDoctors" multiple>
+    <option value="4">Other Dr 1</option>
+</select>
+
+<button type="submit">Create Team</button>
+
+</form>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor & Team Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    Doctor & Team Management
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Add New Doctor</h3>
+        <form action="DoctorServlet" method="post">
+            <input type="hidden" name="action" value="add">
+
+            <input type="text" name="fullName" placeholder="Full Name" required>
+            <input type="date" name="dob" required>
+            <input type="text" name="phone" placeholder="Phone Number">
+            <input type="email" name="email" placeholder="Email">
+
+            <select name="role">
+                <option>Consultant</option>
+                <option>Junior Doctor</option>
+                <option>Other Doctor</option>
+            </select>
+
+            <input type="text" name="specialty" placeholder="Specialty">
+
+            <button type="submit">Save</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

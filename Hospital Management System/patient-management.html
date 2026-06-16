@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>Patient Management</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Add New Patient</h3>
+        <form action="PatientServlet" method="post">
+
+            <input type="text" name="firstName" placeholder="First Name">
+            <input type="text" name="lastName" placeholder="Last Name">
+            <input type="date" name="dob">
+
+            <select name="gender">
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <input type="text" name="insuranceNumber" placeholder="Insurance Number">
+            <textarea name="condition" placeholder="Patient Condition"></textarea>
+
+            <button type="submit">Next</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

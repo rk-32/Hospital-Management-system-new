@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Billing</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>Billing Invoice</header>
+
+<div class="container">
+<div class="card">
+
+<h3>Invoice</h3>
+
+<form action="BillingServlet" method="post">
+
+<input type="text" name="patientName" placeholder="Patient Name">
+<input type="date" name="admissionDate">
+<input type="date" name="dischargeDate">
+
+<label>Consultation Fee</label>
+<input type="number" name="consultation">
+
+<label>Lab Test</label>
+<input type="number" name="labTest">
+
+<label>X-Ray</label>
+<input type="number" name="xray">
+
+<button type="submit">Generate Bill</button>
+
+</form>
+
+</div>
+</div>
+</body>
+</html>
